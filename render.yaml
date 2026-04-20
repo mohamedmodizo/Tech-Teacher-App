@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: tech-teacher-phone-app
+    env: python
+    buildCommand: ""
+    startCommand: python app.py
+    healthCheckPath: /health
